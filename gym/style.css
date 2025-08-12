@@ -1,0 +1,365 @@
+body {
+            background-color: black;
+        }
+        h1 {
+            color: white;
+        }
+
+
+
+
+.custom-btn {
+  background: #000 !important;
+  color: #fff !important;
+  border: .1px solid #f03203 !important;
+  border-radius: 30px;
+  font-weight: 600;
+  padding: 8px 24px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.custom-btn:hover, .custom-btn:focus {
+  background: rgb(223, 95, 44) !important;
+  color: #000 !important;
+  border-color: rgb(240, 88, 28) !important;
+}
+
+
+.scrolling-quotes {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll-left 10s linear infinite;
+}
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+.hover-image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.hover-text {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  top: 0; 
+  bottom: auto;
+  transform: none;
+  height: 100%;
+  width: 100%; 
+  text-align: left;
+  padding: 1rem;
+}
+
+.hover-image-container:hover .hover-text {
+  opacity: 2;
+  background: rgba(0,0,0,0.6);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+  
+    .image-container {
+      display: flex;
+      gap: 10rem;
+      justify-content: center; 
+      align-items: start; 
+      flex-wrap: wrap; 
+      flex-grow: 3;
+    }
+
+    .image-container img {
+      width: 300px;
+      height: 300px;
+      border-radius: 10px;
+    }
+  
+  .service-image-box {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.service-image-box img {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.service-image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff;
+  padding: 1.2rem 1rem 1rem 1rem;
+  border-radius: 0 0 10px 10px;
+}
+
+.service-heading {
+  margin: 0;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.service-image-box:hover .service-heading {
+  color: rgb(255, 51, 0);
+}
+
+.service-desc {
+  font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+  text-align: center;
+  font-weight: 100;
+}
+
+.card-hover:hover {
+  box-shadow: 0 8px 32px 0 rgba(219, 73, 6, 0.363);
+  transform: scale(1.05);
+}
+
+
+
+
+ /* Transparent blurred navbar background */
+.navbar {
+  background: rgba(20, 20, 20, 0.5) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+}
+ .navbar-nav .nav-link {
+  color: #fff !important;
+  font-size: 1.1rem;
+  position: relative;
+  padding-bottom: 6px;
+  transition: color 0.2s;
+}
+
+.navbar-nav .nav-link.nav-underline.active,
+.navbar-nav .nav-link.nav-underline:focus,
+.navbar-nav .nav-link.nav-underline:hover {
+  color: rgb(255, 255, 255) !important;
+}
+
+.navbar-nav .nav-link.nav-underline.active::after,
+.navbar-nav .nav-link.nav-underline:focus::after,
+.navbar-nav .nav-link.nav-underline:hover::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: rgb(255, 72, 0);
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  border-radius: 2px;
+}
+
+.btn-contact {
+  background: #fff;
+  color: #222;
+  border-radius: 30px;
+  font-weight: 600;
+  padding: 8px 24px;
+  border: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-contact:hover, .btn-contact:focus {
+  background: rgb(255, 60, 0);
+  color: #fff;
+}
+
+
+
+/*hero section styles*/
+
+.hero-text-block {
+  margin-top: 5rem;
+  margin-left: 2vw;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .hero-text-block span,
+  .hero-text-block div.text-white {
+    font-size: 2.2rem !important;
+  }
+  .hero-text-block {
+    margin-left: 4vw;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Glassy image hover transition */
+.glassy-img-container {
+  position: relative;
+  overflow: hidden;
+}
+.glassy-img {
+  transition: opacity 0.6s cubic-bezier(.4,0,.2,1);
+  display: block;
+  width: 100%;
+  filter: blur(0px);
+  z-index: 1;
+  position: relative;
+}
+.glassy-img-hover {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: auto;
+  opacity: 0;
+  transition: opacity 0.6s cubic-bezier(.4,0,.2,1), filter 0.6s;
+  filter: blur(8px) brightness(1.1);
+  z-index: 2;
+}
+.glassy-img-container:hover .glassy-img {
+  opacity: 0;
+}
+.glassy-img-container:hover .glassy-img-hover {
+  opacity: 1;
+  filter: blur(0px) brightness(1.1);
+}
+
+/* Custom Join Now button */
+.custom-btn-join {
+  background: #fff;
+  color: rgb(255, 51, 0);
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 10px 32px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(255,51,0,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.custom-btn-join:hover, .custom-btn-join:focus {
+  background: rgb(255, 51, 0);
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+/* gym portraits marquee images */
+
+.marquee-row {
+  background: rgba(20,20,20,0.3);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+.marquee-left {
+  animation: marquee-left 18s linear infinite;
+}
+
+.marquee-right {
+  animation: marquee-right 18s linear infinite;
+}
+
+.marquee-track img {
+  width: 180px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+@keyframes marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+
+
+
+
+
+/* footer styles */
+
+
+.footer-bg {
+  background: linear-gradient(90deg, #232526 0%, #393939 100%);
+  border-radius: 40px 40px 0 0;
+  box-shadow: 0 -4px 32px rgba(0,0,0,0.18);
+}
+.footer-bg h5, .footer-bg h3 {
+  letter-spacing: 1px;
+}
+.footer-bg ul {
+  padding-left: 0;
+}
+.footer-bg li {
+  font-size: 1.08rem;
+  margin-bottom: 0.7rem;
+}
+.footer-social .footer-icon img {
+  transition: transform 0.2s;
+}
+.footer-social .footer-icon img:hover {
+  transform: scale(1.2);
+}
+@media (max-width: 991px) {
+  .footer-bg {
+    border-radius: 24px 24px 0 0;
+    padding-bottom: 2rem;
+  }
+}
